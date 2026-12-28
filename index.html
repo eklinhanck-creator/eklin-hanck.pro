@@ -155,7 +155,6 @@
         .press-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.75rem; max-width: 72rem; margin: 0 auto; }
         .press-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #e2e8f0; border-radius: 0.75rem; overflow: hidden; transition: box-shadow 0.2s; min-width: 0; }
         .press-card:hover { box-shadow: 0 10px 24px rgba(15,23,42,0.12); }
-        .press-static:hover { box-shadow: none; }
         .press-img { display: block; aspect-ratio: 16 / 10; background: #e2e8f0; overflow: hidden; }
         .press-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
         .press-fit { background: #f1f5f9; }
@@ -846,16 +845,17 @@
                 </p>
             </div>
             <div class="press-grid">
-                <article class="press-card press-static">
-                    <div class="press-img">
+                <article class="press-card">
+                    <a class="press-img" href="/articles/transformation-digitale-microfinance.html" tabindex="-1" aria-hidden="true">
                         <img src="images/press/press-8.jpg" alt="" loading="lazy" decoding="async">
-                    </div>
+                    </a>
                     <div class="press-body">
-                        <p class="press-meta"><span class="press-src">CAGECFI</span> · <span class="press-role"><span data-lang="en">Author</span><span data-lang="fr">Auteur</span></span> · <span data-lang="en">Ouagadougou, 22 Dec 2026</span><span data-lang="fr">Ouagadougou, 22 déc. 2026</span></p>
-                        <h3 class="press-title" data-lang="en">Digital transformation of microfinance: from listening to clients to creating value</h3>
-                        <h3 class="press-title" data-lang="fr">Transformation digitale de la microfinance : de l’écoute client à la création de valeur</h3>
+                        <p class="press-meta"><span class="press-src">KHEYS</span> · <span class="press-role"><span data-lang="en">Author</span><span data-lang="fr">Auteur</span></span> · <span data-lang="en">Ouagadougou, 22 Dec 2026</span><span data-lang="fr">Ouagadougou, 22 déc. 2026</span></p>
+                        <h3 class="press-title" data-lang="en"><a href="/articles/transformation-digitale-microfinance.html">Digital transformation of microfinance: from listening to clients to creating value</a></h3>
+                        <h3 class="press-title" data-lang="fr"><a href="/articles/transformation-digitale-microfinance.html">Transformation digitale de la microfinance : de l’écoute client à la création de valeur</a></h3>
                         <p class="press-lead" data-lang="en">A consultation day with APIM-BF in Ouagadougou: 35 participants from 21 microfinance institutions, a shared diagnosis of technology usage and concrete improvement actions.</p>
                         <p class="press-lead" data-lang="fr">Une journée de concertation avec l’APIM-BF à Ouagadougou : 35 participants de 21 institutions de microfinance, un diagnostic partagé des usages technologiques et des actions concrètes d’amélioration.</p>
+                        <a class="press-more" href="/articles/transformation-digitale-microfinance.html"><span data-lang="en">Read the article</span><span data-lang="fr">Lire l’article</span> <span aria-hidden="true">&rarr;</span></a>
                     </div>
                 </article>
                 <article class="press-card">
