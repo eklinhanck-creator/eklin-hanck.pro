@@ -1,6 +1,6 @@
 {
   "_readme": "Contenus éditoriaux de la page d'accueil (blocs V3), copie structurée du HTML statique pour une reprise future dans un CMS. Le HTML reste la source servie : en cas de modification, mettre à jour le HTML et ce fichier. Chaque section concernée porte un attribut data-content correspondant à la clé de ce fichier. Chemins d'images relatifs à la racine du site.",
-  "version": 1,
+  "version": 2,
   "featured": {
     "items": [
       {
@@ -139,20 +139,72 @@
       }
     ]
   },
-  "expertiseTransversal": {
-    "label": {
-      "en": "Cross-sector expertise",
-      "fr": "Expertise transversale"
-    },
+  "expertise": {
     "title": {
-      "en": "Strategic communications & visibility",
-      "fr": "Communication stratégique & rayonnement"
+      "en": "My expertise",
+      "fr": "Mon expertise"
     },
-    "text": {
-      "en": "Brand positioning, marketing, public relations, institutional communications and project visibility: I also support organisations beyond financial services.",
-      "fr": "Positionnement de marque, marketing, relations publiques, communication institutionnelle et mise en valeur des projets : j’accompagne aussi la visibilité des organisations au-delà du secteur financier."
+    "intro": {
+      "en": "A commercial and technological foundation complemented by brand strategy, marketing and communications.",
+      "fr": "Un socle commercial et technologique, enrichi par la stratégie de marque, le marketing et la communication."
     },
-    "contactReason": "communication"
+    "items": [
+      {
+        "title": {
+          "en": "Commercial leadership",
+          "fr": "Leadership commercial"
+        },
+        "text": {
+          "en": "Growth strategy, sales team leadership, key account negotiations and complex tenders.",
+          "fr": "Stratégie de croissance, coordination des équipes, négociation grands comptes et pilotage d'appels d'offres."
+        }
+      },
+      {
+        "title": {
+          "en": "FinTech & Core Banking",
+          "fr": "FinTech & Core Banking"
+        },
+        "text": {
+          "en": "Banking solutions, ERP, digital finance, credit systems and compliance technology.",
+          "fr": "Solutions bancaires, ERP, finance digitale, systèmes de crédit et technologies de conformité."
+        }
+      },
+      {
+        "title": {
+          "en": "Payments & interoperability",
+          "fr": "Paiements & interopérabilité"
+        },
+        "text": {
+          "en": "Instant payments, PI-SPI, mobile money, integrations and regional financial infrastructure.",
+          "fr": "Paiement instantané, PI-SPI, mobile money, intégrations et infrastructures financières régionales."
+        }
+      },
+      {
+        "title": {
+          "en": "International partnerships",
+          "fr": "Partenariats internationaux"
+        },
+        "text": {
+          "en": "Technology alliances, market development and collaboration between European and African stakeholders.",
+          "fr": "Alliances technologiques, développement de marchés et collaborations entre acteurs européens et africains."
+        }
+      }
+    ],
+    "transversal": {
+      "label": {
+        "en": "Cross-sector expertise",
+        "fr": "Expertise transversale"
+      },
+      "title": {
+        "en": "Strategic communications & visibility",
+        "fr": "Communication stratégique & rayonnement"
+      },
+      "text": {
+        "en": "Brand positioning, marketing, public relations, institutional communications and project visibility: I also support organisations beyond financial services.",
+        "fr": "Positionnement de marque, marketing, relations publiques, communication institutionnelle et mise en valeur des projets : j’accompagne aussi la visibilité des organisations au-delà du secteur financier."
+      },
+      "contactReason": "communication"
+    }
   },
   "selectedWork": [
     {
@@ -181,7 +233,7 @@
           "en": "Read my analysis →",
           "fr": "Lire mon analyse →"
         },
-        "external": false
+        "external": true
       }
     },
     {
@@ -284,6 +336,201 @@
           "en": "Professional networking",
           "fr": "Networking professionnel"
         }
+      }
+    ]
+  },
+  "profile": {
+    "title": {
+      "en": "A career at the intersection of business, technology and strategy",
+      "fr": "Un parcours à la croisée du commerce, des technologies et de la stratégie"
+    },
+    "text": {
+      "en": "From industrial computing to commercial leadership, I have built a profile that can engage technical teams and decision-makers, complemented by experience in marketing and communications.",
+      "fr": "De l’informatique industrielle à la direction commerciale, j’ai construit un profil capable de dialoguer avec les équipes techniques et les décideurs. Mon expérience en marketing et communication complète cette approche."
+    },
+    "timeline": [
+      {
+        "period": {
+          "en": "2024 – Present",
+          "fr": "2024 – Aujourd'hui"
+        },
+        "title": {
+          "en": "Chief Commercial Officer · CAGECFI S.A.",
+          "fr": "Directeur Commercial · CAGECFI S.A."
+        },
+        "text": {
+          "en": "Commercial strategy, key accounts and multi-country growth.",
+          "fr": "Stratégie commerciale, grands comptes et croissance multi-pays."
+        }
+      },
+      {
+        "period": {
+          "en": "2019 – 2024",
+          "fr": "2019 – 2024"
+        },
+        "title": {
+          "en": "Product Marketing & Innovation Manager",
+          "fr": "Responsable Marketing Produit & Innovation"
+        },
+        "text": {
+          "en": "Digital product launches and partnerships with telecom operators.",
+          "fr": "Lancement de produits digitaux et partenariats avec les opérateurs télécoms."
+        }
+      },
+      {
+        "period": {
+          "en": "2017 – 2019",
+          "fr": "2017 – 2019"
+        },
+        "title": {
+          "en": "Technical Sales Executive · Digital finance",
+          "fr": "Technico-commercial · Finance digitale"
+        },
+        "text": {
+          "en": "Agency banking, mobile banking and financial solutions development.",
+          "fr": "Agency banking, mobile banking et développement de solutions financières."
+        }
+      },
+      {
+        "period": {
+          "en": "Since 2019 · Concurrent role",
+          "fr": "Depuis 2019 · En parallèle"
+        },
+        "title": {
+          "en": "Trainer · CAGECFI Academy",
+          "fr": "Formateur · CAGECFI Academy"
+        },
+        "text": {
+          "en": "Capacity building for finance professionals.",
+          "fr": "Renforcement des capacités des professionnels de la finance."
+        }
+      }
+    ]
+  },
+  "insights": {
+    "title": {
+      "en": "Insights & perspectives",
+      "fr": "Analyses & perspectives"
+    },
+    "items": [
+      {
+        "image": {
+          "src": "images/press/press-8.jpg",
+          "alt": {
+            "en": "Consultation with APIM-BF",
+            "fr": "Concertation avec l’APIM-BF"
+          }
+        },
+        "meta": {
+          "en": "22.12.2026 · KHEYS",
+          "fr": "22.12.2026 · KHEYS"
+        },
+        "title": {
+          "en": "Digital transformation of microfinance: from listening to creating value",
+          "fr": "Transformation digitale de la microfinance : de l'écoute à la création de valeur"
+        },
+        "text": null,
+        "link": {
+          "href": "articles/transformation-digitale-microfinance.html",
+          "label": {
+            "en": "Read article →",
+            "fr": "Lire l'article →"
+          },
+          "external": true
+        }
+      },
+      {
+        "image": {
+          "src": "images/press/press-3.jpg",
+          "alt": {
+            "en": "Workshop on BCEAO interoperability",
+            "fr": "Atelier sur l’interopérabilité BCEAO"
+          }
+        },
+        "meta": {
+          "en": "08.11.2025 · LOMÉ GAZETTE",
+          "fr": "08.11.2025 · LOMÉ GAZETTE"
+        },
+        "title": {
+          "en": "BCEAO interoperability and financial transformation",
+          "fr": "L'interopérabilité BCEAO au service de la transformation financière"
+        },
+        "text": {
+          "en": "Press coverage of the CAGECFI and Ecobank workshop in Lomé.",
+          "fr": "Retour presse sur l'atelier CAGECFI et Ecobank à Lomé."
+        },
+        "link": {
+          "href": "https://lomegazette.com/pi-spi-interoperabilite-bceao-cagecfi-et-ecobank-sensibilisent-les-institutions-de-microfinance-aux-integrations-techniques/",
+          "label": {
+            "en": "Read publication →",
+            "fr": "Lire la publication →"
+          },
+          "external": true
+        }
+      },
+      {
+        "image": {
+          "src": "images/press/press-1.jpg",
+          "alt": {
+            "en": "Jiway at African Inclusive Finance Week 2025",
+            "fr": "Jiway à la Semaine africaine de la finance inclusive 2025"
+          }
+        },
+        "meta": {
+          "en": "21.10.2025 · JIWAY",
+          "fr": "21.10.2025 · JIWAY"
+        },
+        "title": {
+          "en": "Innovation and inclusive finance: SAM 2025",
+          "fr": "Innovation et finance inclusive : SAM 2025"
+        },
+        "text": {
+          "en": "Partner publication on African Inclusive Finance Week.",
+          "fr": "Publication partenaire sur la Semaine africaine de la finance inclusive."
+        },
+        "link": {
+          "href": "https://jiway.lu/jiway-at-the-african-week-of-inclusive-finance-sam-2025-driving-innovation-and-inclusion-in-africa/",
+          "label": {
+            "en": "Read publication →",
+            "fr": "Lire la publication →"
+          },
+          "external": true
+        }
+      }
+    ],
+    "videos": [
+      {
+        "href": "https://youtube.com/watch?v=LMiFU2DeUEU",
+        "image": {
+          "src": "images/videos/video-1.jpg",
+          "alt": {
+            "en": "YouTube thumbnail: SAM 2025 · AI scoring and credit workflows",
+            "fr": "Miniature YouTube : SAM 2025 · Scoring IA et workflow crédit"
+          }
+        },
+        "title": "SAM 2025 · AI scoring and credit workflows"
+      },
+      {
+        "href": "https://youtube.com/watch?v=YlIe9ngPMi4",
+        "image": {
+          "src": "images/videos/video-2.jpg",
+          "alt": {
+            "en": "YouTube thumbnail: SIPEN · Innovation and compliance",
+            "fr": "Miniature YouTube : SIPEN · Innovation et conformité"
+          }
+        },
+        "title": "SIPEN · Innovation and compliance"
+      },
+      {
+        "href": "https://youtube.com/shorts/HYphkT-M5Ak",
+        "image": {
+          "src": "images/videos/video-3.jpg",
+          "alt": {
+            "en": "YouTube thumbnail: CAGECFI × Ecobank · PI-SPI workshop",
+            "fr": "Miniature YouTube : CAGECFI × Ecobank · Atelier PI-SPI"
+          }
+        },
+        "title": "CAGECFI × Ecobank · PI-SPI workshop"
       }
     ]
   },
