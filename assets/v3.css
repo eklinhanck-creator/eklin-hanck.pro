@@ -131,8 +131,6 @@ header .nav{gap:14px}
 html[lang="en"] [data-lang="fr"], html[lang="fr"] [data-lang="en"] { display: none !important; }
 .nav .brand span, .nav-item span { display: inline; }
 .language button.active { }
-.profile-intro { max-width: 46rem; }
-.profile-intro .cred { margin-top: 22px; }
 .form-grid { display: grid; gap: 10px; }
 .form-grid > div { display: grid; gap: 5px; }
 .form-error { background: #fef2f2; color: #991b1b; border-left: 4px solid #dc2626; border-radius: 4px; padding: 10px 12px; font-size: 14px; }
@@ -145,13 +143,7 @@ html[lang="en"] [data-lang="fr"], html[lang="fr"] [data-lang="en"] { display: no
 .hidden { display: none; }
 
 h1, h2, h3 { font-weight: 700; }
-.profile-intro { max-width: none; }
-.profile-intro > div { max-width: 46rem; }
-.profile-intro h2 { font-size: clamp(27px, 3vw, 39px); line-height: 1.14; letter-spacing: -1.25px; margin: 0 0 14px; color: var(--ink); }
-.profile-intro p { color: var(--muted); margin: 0 0 14px; }
 .contact-form .hidden { display: none !important; }
-#communication { padding: 0 0 64px; margin-top: -56px; }
-@media (max-width: 760px) { #communication { margin-top: -20px; padding-bottom: 40px; } }
 /* sections conservées : même largeur, mêmes titres que les blocs V3 */
 main > section.py-24 { padding-top: 72px; padding-bottom: 72px; }
 main > section.py-24 > div[class*="max-w-"] { width: min(1180px, calc(100% - 64px)); max-width: none; padding-left: 0; padding-right: 0; margin-left: auto; margin-right: auto; }

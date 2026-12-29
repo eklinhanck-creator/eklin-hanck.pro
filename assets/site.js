@@ -4,8 +4,8 @@
   'use strict';
   var html = document.documentElement;
   var FIELD_LABELS = {
-    en: { 'f-name': 'Name', 'f-email': 'Email', 'f-message': 'Message', 'f-subject': 'Reason for contact' },
-    fr: { 'f-name': 'Nom', 'f-email': 'E-mail', 'f-message': 'Message', 'f-subject': 'Motif de contact' }
+    en: { 'f-name': 'Name', 'f-email': 'Professional email', 'f-message': 'Message', 'f-subject': 'Reason for contact' },
+    fr: { 'f-name': 'Nom', 'f-email': 'Email professionnel', 'f-message': 'Message', 'f-subject': 'Motif de contact' }
   };
 
   function apply(lang) {
