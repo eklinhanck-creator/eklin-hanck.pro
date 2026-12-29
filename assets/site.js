@@ -95,3 +95,57 @@
     });
   });
 })();
+
+/* Vidéos YouTube : le lecteur ne se charge qu'au clic (aucune requête vers YouTube avant),
+   redirections des anciennes ancres, titre de page selon la langue. */
+(function () {
+  'use strict';
+  var html = document.documentElement;
+
+  // 1) Lecture au clic (youtube-nocookie), une seule vidéo à la fois
+  var current = null;
+  function restore() {
+    if (!current) return;
+    current.frame.replaceWith(current.button);
+    current = null;
+  }
+  document.querySelectorAll('.video-card[data-yt] .video-play').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      restore();
+      var card = btn.closest('.video-card');
+      var box = document.createElement('div');
+      box.className = 'video-thumb video-playing';
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + card.dataset.yt + '?autoplay=1&rel=0&playsinline=1';
+      f.title = html.lang === 'fr' ? btn.dataset.titleFr : btn.dataset.titleEn;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.setAttribute('allowfullscreen', '');
+      f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      box.appendChild(f);
+      btn.replaceWith(box);
+      current = { frame: box, button: btn };
+    });
+  });
+
+  // 2) Anciennes ancres de l'accueil devenues des pages
+  var MOVED = { '#gallery': 'in-the-field.html', '#press': 'press.html', '#videos': '#publications' };
+  function redirect() {
+    var target = MOVED[location.hash];
+    if (!target) return;
+    var onHome = /\/(index\.html)?$/.test(location.pathname);
+    if (!onHome) return;
+    if (target.charAt(0) === '#') location.hash = target; else location.replace(target);
+  }
+  redirect();
+  window.addEventListener('hashchange', redirect);
+
+  // 3) Titre de l'onglet selon la langue (pages secondaires)
+  function titleFor(lang) {
+    var d = html.dataset;
+    if (d.titleEn && d.titleFr) document.title = lang === 'fr' ? d.titleFr : d.titleEn;
+  }
+  titleFor(html.lang);
+  document.querySelectorAll('[data-set-lang]').forEach(function (b) {
+    b.addEventListener('click', function () { titleFor(b.getAttribute('data-set-lang')); });
+  });
+})();
