@@ -1,0 +1,69 @@
+{
+  "id": "safit-2026",
+  "type": "event",
+  "status": "published-after-approval",
+  "featured": true,
+  "featuredOrder": 3,
+  "startDate": "2026-07-16",
+  "endDate": "2026-07-18",
+  "location": {
+    "fr": "Ouagadougou, Burkina Faso",
+    "en": "Ouagadougou, Burkina Faso"
+  },
+  "title": {
+    "fr": "SAFIT 2026 — La digitalisation au service de la croissance",
+    "en": "SAFIT 2026 — Digitalisation as a driver of growth"
+  },
+  "summary": {
+    "fr": "Première édition du Salon africain de la finance et de l’innovation technologique. Prise de parole à l’ouverture et panel ERP et comptabilité SYCEBNL des ONG et associations.",
+    "en": "Inaugural African Finance and Technological Innovation Fair. Opening remarks and a panel on ERP and SYCEBNL accounting for NGOs and associations."
+  },
+  "cover": "images/safit-2026/panel-erp-sycebnl.webp",
+  "gallery": [
+    {
+      "src": "images/safit-2026/discours-ouverture.webp",
+      "caption": {
+        "fr": "Intervention lors de l’ouverture",
+        "en": "Opening remarks"
+      }
+    },
+    {
+      "src": "images/safit-2026/panel-erp-sycebnl.webp",
+      "caption": {
+        "fr": "Panel ERP et comptabilité SYCEBNL",
+        "en": "ERP and SYCEBNL accounting panel"
+      }
+    },
+    {
+      "src": "images/safit-2026/interview.webp",
+      "caption": {
+        "fr": "Interview et échanges médias",
+        "en": "Interview and media engagement"
+      }
+    },
+    {
+      "src": "images/safit-2026/visite-stands.webp",
+      "caption": {
+        "fr": "Visite des stands et rencontres",
+        "en": "Exhibitor visits and networking"
+      }
+    },
+    {
+      "src": "images/safit-2026/remise-attestation.webp",
+      "caption": {
+        "fr": "Remise d’une attestation de participation",
+        "en": "Presentation of a participation certificate"
+      }
+    }
+  ],
+  "video": {
+    "src": "videos/safit-2026-retour-en-images.mp4",
+    "poster": "images/safit-2026/discours-ouverture.webp",
+    "durationSeconds": 317
+  },
+  "sources": [
+    "https://www.safit-africa.com/",
+    "https://lefaso.net/?id_article=147914&page=impression",
+    "https://lefaso.net/?id_article=147969&page=impression"
+  ]
+}

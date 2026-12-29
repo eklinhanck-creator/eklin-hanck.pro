@@ -1,0 +1,405 @@
+{
+  "_readme": "Contenus éditoriaux de la page d'accueil (blocs V3), copie structurée du HTML statique pour une reprise future dans un CMS. Le HTML reste la source servie : en cas de modification, mettre à jour le HTML et ce fichier. Chaque section concernée porte un attribut data-content correspondant à la clé de ce fichier. Chemins d'images relatifs à la racine du site.",
+  "version": 1,
+  "featured": {
+    "items": [
+      {
+        "image": {
+          "src": "images/gallery/photo-2.jpg",
+          "alt": {
+            "en": "Attending VivaTech in Paris",
+            "fr": "Participation à VivaTech à Paris"
+          }
+        },
+        "meta": {
+          "en": "VivaTech · Paris",
+          "fr": "VivaTech · Paris"
+        },
+        "title": {
+          "en": "VivaTech: innovation & international outlook",
+          "fr": "VivaTech : innovation & ouverture internationale"
+        },
+        "text": {
+          "en": "Exploring connections between European and African technology ecosystems.",
+          "fr": "Explorer les passerelles entre les écosystèmes technologiques européens et africains."
+        },
+        "link": {
+          "href": "https://www.linkedin.com/posts/eklinhanck_vivatech-corebanking-crossborder-share-7473010326020612097-dkrp/",
+          "label": {
+            "en": "Explore the event ↗",
+            "fr": "Découvrir la rencontre ↗"
+          },
+          "external": true
+        }
+      },
+      {
+        "image": {
+          "src": "images/gallery/photo-3.jpg",
+          "alt": {
+            "en": "Professional networking at EY Law Luxembourg",
+            "fr": "Networking professionnel à EY Law Luxembourg"
+          }
+        },
+        "meta": {
+          "en": "EY Law · Luxembourg",
+          "fr": "EY Law · Luxembourg"
+        },
+        "title": {
+          "en": "Networking in Luxembourg",
+          "fr": "Networking au Luxembourg"
+        },
+        "text": {
+          "en": "The Indian Business Chamber of Luxembourg’s “Space Tech in 2030” event at EY Law.",
+          "fr": "Rencontre « Space Tech in 2030 » de l’Indian Business Chamber of Luxembourg, chez EY Law."
+        },
+        "link": {
+          "href": "#europe",
+          "label": {
+            "en": "My international network →",
+            "fr": "Mon réseau international →"
+          },
+          "external": false
+        }
+      },
+      {
+        "image": {
+          "src": "images/safit-2026/panel-erp-sycebnl.webp",
+          "alt": {
+            "en": "SAFIT 2026 panel on ERP and SYCEBNL accounting",
+            "fr": "Panel SAFIT 2026 sur les ERP et la comptabilité SYCEBNL"
+          }
+        },
+        "meta": {
+          "en": "16–18 July 2026 · Ouagadougou",
+          "fr": "16–18 juillet 2026 · Ouagadougou"
+        },
+        "title": {
+          "en": "SAFIT 2026: finance & innovation",
+          "fr": "SAFIT 2026 : finance & innovation"
+        },
+        "text": {
+          "en": "Speaking, a panel on ERP and nonprofit accounting, and conversations with African finance stakeholders.",
+          "fr": "Prise de parole, panel sur les ERP et la comptabilité des ONG et associations, échanges avec les acteurs de la finance africaine."
+        },
+        "link": {
+          "href": "#safit-2026",
+          "label": {
+            "en": "SAFIT highlights →",
+            "fr": "Retour sur le SAFIT →"
+          },
+          "external": false
+        }
+      }
+    ]
+  },
+  "speaking": {
+    "label": {
+      "en": "Speaking & conferences",
+      "fr": "Conférences & interventions"
+    },
+    "title": {
+      "en": "Invite me to speak.",
+      "fr": "Invitez-moi à prendre la parole."
+    },
+    "lead": {
+      "en": "I speak on digital transformation, inclusive finance, business development and innovation. I welcome invitations from conference, forum, summit, institutional and professional event organisers.",
+      "fr": "J’interviens sur les enjeux de transformation digitale, finance inclusive, développement commercial et innovation. Je suis ouvert aux invitations d’organisateurs de conférences, forums, sommets, institutions ou événements professionnels."
+    },
+    "contactReason": "intervention",
+    "formats": [
+      {
+        "title": {
+          "en": "Panellist",
+          "fr": "Panéliste"
+        },
+        "text": {
+          "en": "Share practical expertise and contribute to discussions.",
+          "fr": "Partager une expertise terrain et enrichir les débats."
+        }
+      },
+      {
+        "title": {
+          "en": "Speaker / Keynote",
+          "fr": "Speaker / Keynote"
+        },
+        "text": {
+          "en": "Speak on growth, innovation and transformation.",
+          "fr": "Intervenir sur les enjeux de croissance, d’innovation et de transformation."
+        }
+      },
+      {
+        "title": {
+          "en": "Moderator",
+          "fr": "Modérateur"
+        },
+        "text": {
+          "en": "Frame discussions and bring different perspectives together.",
+          "fr": "Structurer les échanges et faire émerger des perspectives complémentaires."
+        }
+      }
+    ]
+  },
+  "expertiseTransversal": {
+    "label": {
+      "en": "Cross-sector expertise",
+      "fr": "Expertise transversale"
+    },
+    "title": {
+      "en": "Strategic communications & visibility",
+      "fr": "Communication stratégique & rayonnement"
+    },
+    "text": {
+      "en": "Brand positioning, marketing, public relations, institutional communications and project visibility: I also support organisations beyond financial services.",
+      "fr": "Positionnement de marque, marketing, relations publiques, communication institutionnelle et mise en valeur des projets : j’accompagne aussi la visibilité des organisations au-delà du secteur financier."
+    },
+    "contactReason": "communication"
+  },
+  "selectedWork": [
+    {
+      "image": {
+        "src": "images/press/press-8.jpg",
+        "alt": {
+          "en": "APIM Burkina Faso consultation event",
+          "fr": "Journée de concertation de l'APIM Burkina Faso"
+        }
+      },
+      "meta": {
+        "en": "Client engagement · Burkina Faso · 2026",
+        "fr": "Relation client · Burkina Faso · 2026"
+      },
+      "title": {
+        "en": "Listening to institutions to create value",
+        "fr": "Écouter les institutions pour créer de la valeur"
+      },
+      "text": {
+        "en": "Consultation with APIM-BF to identify operational challenges and digital transformation priorities.",
+        "fr": "Concertation avec l'APIM-BF pour identifier les défis opérationnels et les priorités de transformation numérique des institutions."
+      },
+      "link": {
+        "href": "articles/transformation-digitale-microfinance.html",
+        "label": {
+          "en": "Read my analysis →",
+          "fr": "Lire mon analyse →"
+        },
+        "external": false
+      }
+    },
+    {
+      "image": {
+        "src": "images/gallery/photo-13.jpg",
+        "alt": {
+          "en": "Professional meeting at Jiway in Luxembourg",
+          "fr": "Rencontre professionnelle chez Jiway au Luxembourg"
+        }
+      },
+      "meta": {
+        "en": "Partnership · Luxembourg – Africa",
+        "fr": "Partenariat · Luxembourg – Afrique"
+      },
+      "title": {
+        "en": "CAGECFI × Jiway",
+        "fr": "CAGECFI × Jiway"
+      },
+      "text": {
+        "en": "Initiating and developing a strategic partnership focused on innovation, credit scoring and digital credit workflows.",
+        "fr": "Initiation et développement d'un partenariat stratégique autour de l'innovation, du scoring et de la digitalisation du processus de crédit."
+      },
+      "link": {
+        "href": "https://jiway.lu/jiway-at-the-african-week-of-inclusive-finance-sam-2025-driving-innovation-and-inclusion-in-africa/",
+        "label": {
+          "en": "View partner publication →",
+          "fr": "Voir la publication partenaire →"
+        },
+        "external": true
+      }
+    },
+    {
+      "image": {
+        "src": "images/gallery/photo-5.jpg",
+        "alt": {
+          "en": "PI-SPI presentation at the workshop with Ecobank",
+          "fr": "Présentation PI-SPI lors de l’atelier avec Ecobank"
+        }
+      },
+      "meta": {
+        "en": "Payments · West Africa",
+        "fr": "Paiements · Afrique de l'Ouest"
+      },
+      "title": {
+        "en": "PI-SPI interoperability",
+        "fr": "Interopérabilité PI-SPI"
+      },
+      "text": {
+        "en": "Awareness and commercial support for financial institutions integrating BCEAO's instant payment platform.",
+        "fr": "Sensibilisation et accompagnement commercial des institutions financières pour l'intégration à la plateforme de paiement instantané de la BCEAO."
+      },
+      "link": {
+        "href": "https://lomegazette.com/pi-spi-interoperabilite-bceao-cagecfi-et-ecobank-sensibilisent-les-institutions-de-microfinance-aux-integrations-techniques/",
+        "label": {
+          "en": "Explore the initiative →",
+          "fr": "Découvrir l'initiative →"
+        },
+        "external": true
+      }
+    }
+  ],
+  "europeAfrica": {
+    "label": {
+      "en": "An international perspective",
+      "fr": "Une perspective internationale"
+    },
+    "title": {
+      "en": "Building bridges between Europe and Africa.",
+      "fr": "Créer des passerelles entre l'Europe et l'Afrique."
+    },
+    "lead": {
+      "en": "I am drawn to international collaborations and leadership opportunities at the intersection of technology, market development and Africa–Europe partnerships, particularly with the Luxembourg and Benelux ecosystems.",
+      "fr": "Je privilégie les collaborations et les responsabilités à dimension internationale, au croisement de la technologie, du développement de marchés et des partenariats Afrique–Europe, notamment avec les écosystèmes du Luxembourg et du Benelux."
+    },
+    "references": [
+      {
+        "name": "Jiway",
+        "role": {
+          "en": "Technology partnership",
+          "fr": "Partenariat technologique"
+        }
+      },
+      {
+        "name": "ADA Luxembourg",
+        "role": {
+          "en": "Speaking and training",
+          "fr": "Interventions et formation"
+        }
+      },
+      {
+        "name": "VivaTech",
+        "role": {
+          "en": "Technology ecosystem · Paris",
+          "fr": "Écosystème technologique · Paris"
+        }
+      },
+      {
+        "name": "Luxembourg",
+        "role": {
+          "en": "Professional networking",
+          "fr": "Networking professionnel"
+        }
+      }
+    ]
+  },
+  "contactReasons": [
+    {
+      "value": "intervention",
+      "label": {
+        "en": "Speaking / conference invitation",
+        "fr": "Invitation à intervenir / conférence"
+      }
+    },
+    {
+      "value": "partenariat",
+      "label": {
+        "en": "Partnership or collaboration",
+        "fr": "Partenariat ou collaboration"
+      }
+    },
+    {
+      "value": "opportunite",
+      "label": {
+        "en": "Professional opportunity / CV request",
+        "fr": "Opportunité professionnelle / demande de CV"
+      }
+    },
+    {
+      "value": "communication",
+      "label": {
+        "en": "Communications, marketing & branding",
+        "fr": "Communication, marketing & branding"
+      }
+    },
+    {
+      "value": "conseil",
+      "label": {
+        "en": "Advisory / expertise",
+        "fr": "Conseil / expertise"
+      }
+    },
+    {
+      "value": "autre",
+      "label": {
+        "en": "Other",
+        "fr": "Autre"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "safit-2026",
+      "type": "event",
+      "status": "published-after-approval",
+      "featured": true,
+      "featuredOrder": 3,
+      "startDate": "2026-07-16",
+      "endDate": "2026-07-18",
+      "location": {
+        "fr": "Ouagadougou, Burkina Faso",
+        "en": "Ouagadougou, Burkina Faso"
+      },
+      "title": {
+        "fr": "SAFIT 2026 — La digitalisation au service de la croissance",
+        "en": "SAFIT 2026 — Digitalisation as a driver of growth"
+      },
+      "summary": {
+        "fr": "Première édition du Salon africain de la finance et de l’innovation technologique. Prise de parole à l’ouverture et panel ERP et comptabilité SYCEBNL des ONG et associations.",
+        "en": "Inaugural African Finance and Technological Innovation Fair. Opening remarks and a panel on ERP and SYCEBNL accounting for NGOs and associations."
+      },
+      "cover": "images/safit-2026/panel-erp-sycebnl.webp",
+      "gallery": [
+        {
+          "src": "images/safit-2026/discours-ouverture.webp",
+          "caption": {
+            "fr": "Intervention lors de l’ouverture",
+            "en": "Opening remarks"
+          }
+        },
+        {
+          "src": "images/safit-2026/panel-erp-sycebnl.webp",
+          "caption": {
+            "fr": "Panel ERP et comptabilité SYCEBNL",
+            "en": "ERP and SYCEBNL accounting panel"
+          }
+        },
+        {
+          "src": "images/safit-2026/interview.webp",
+          "caption": {
+            "fr": "Interview et échanges médias",
+            "en": "Interview and media engagement"
+          }
+        },
+        {
+          "src": "images/safit-2026/visite-stands.webp",
+          "caption": {
+            "fr": "Visite des stands et rencontres",
+            "en": "Exhibitor visits and networking"
+          }
+        },
+        {
+          "src": "images/safit-2026/remise-attestation.webp",
+          "caption": {
+            "fr": "Remise d’une attestation de participation",
+            "en": "Presentation of a participation certificate"
+          }
+        }
+      ],
+      "video": {
+        "src": "videos/safit-2026-retour-en-images.mp4",
+        "poster": "images/safit-2026/discours-ouverture.webp",
+        "durationSeconds": 317
+      },
+      "sources": [
+        "https://www.safit-africa.com/",
+        "https://lefaso.net/?id_article=147914&page=impression",
+        "https://lefaso.net/?id_article=147969&page=impression"
+      ]
+    }
+  ]
+}
