@@ -142,6 +142,16 @@ html[lang="en"] [data-lang="fr"], html[lang="fr"] [data-lang="en"] { display: no
 .contact-links a[data-cv-request] { cursor: pointer; }
 .hidden { display: none; }
 
+main > section.py-24 > div > div:first-child.text-center h1 { font-size: clamp(27px, 3vw, 39px); line-height: 1.14; letter-spacing: -1.25px; margin: 0 0 8px; color: var(--ink); }
+.more-link { margin: 26px 0 0; display: flex; gap: 18px; flex-wrap: wrap; }
+.page-back { padding: 0 0 56px; }
+button.video-thumb { border: 0; padding: 0; width: 100%; cursor: pointer; font: inherit; }
+.video-thumb iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.video-thumb.video-playing { display: block; }
+a.video-watch { text-decoration: none; }
+a.video-watch:hover { text-decoration: underline; }
+.video-card .video-copy { min-width: 0; }
+
 h1, h2, h3 { font-weight: 700; }
 .contact-form .hidden { display: none !important; }
 /* sections conservées : même largeur, mêmes titres que les blocs V3 */
